@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://empo.cc/map.xml
+Sitemap: https://www.empo.cc/map.xml

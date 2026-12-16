@@ -8,27 +8,27 @@
   <meta name="theme-color" content="#cf9c9c">
   <meta name="color-scheme" content="light dark">
 
-  <title>Empo.cc</title>
+  <title>Empo.cc | Empo's Websites, Projects &amp; Experiments</title>
 
-  <meta name="description" content="Welcome to Empo.cc. Explore my websites, hosted projects, development experiments and archived creations. Built by Empo.">
+  <meta name="description" content="Explore Empo's websites, hosted projects, and development experiments on Empo.cc. Discover current projects and archived creations.">
 
   <meta name="keywords" content="Empo, Empo.cc, web development, projects, hosted websites, Roblox development">
 
   <meta name="author" content="Empo">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://empo.cc/">
+  <link rel="canonical" href="https://www.empo.cc/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Empo.cc — Personal Website & Projects">
-  <meta property="og:description" content="Explore my websites, hosted projects and development experiments.">
-  <meta property="og:url" content="https://empo.cc/">
+  <meta property="og:description" content="Explore Empo's websites, hosted projects, and development experiments.">
+  <meta property="og:url" content="https://www.empo.cc/">
   <meta property="og:site_name" content="Empo.cc">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Empo.cc">
-  <meta name="twitter:description" content="Explore my websites and projects.">
+  <meta name="twitter:description" content="Explore Empo's websites, hosted projects, and development experiments.">
 
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23cf9c9c'/%3E%3Ctext x='50' y='69' font-size='65' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EE%3C/text%3E%3C/svg%3E">
@@ -36,12 +36,97 @@
   <!-- Main stylesheet -->
   <link rel="stylesheet" href="/style.css">
 
- <!-- Cookie consent -->
-<script
-  type="text/javascript"
-  charset="UTF-8"
-  src="https://cdn.cookie-script.com/s/88e726aea7cc3c4d891452f741c671a6.js">
-</script>
+   <!-- Google Consent Mode defaults must run before any Google tag. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    const storedConsent = (type) => {
+      try { return localStorage.getItem(`stcm.consent.${type}`) === 'true' ? 'granted' : 'denied'; }
+      catch { return 'denied'; }
+    };
+    gtag('consent', 'default', {
+      analytics_storage: storedConsent('analytics'),
+      ad_storage: storedConsent('marketing'),
+      ad_user_data: storedConsent('marketing'),
+      ad_personalization: storedConsent('marketing'),
+      functionality_storage: 'granted',
+      security_storage: 'granted'
+    });
+  </script>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.1/silktide-consent-manager.css"
+    integrity="sha384-EdMq+R+YOnsbelo08wPenoTlnxbAyxI11NMIxzugx/qAsbh64KcOkqxYqq6pfvO/"
+    crossorigin="anonymous">
+  <style>
+    #stcm-wrapper {
+      --boxShadow: -5px 5px 10px 0px #00000012, 0px 0px 50px 0px #0000001a;
+      --fontFamily: Helvetica Neue, Segoe UI, Arial, sans-serif;
+      --primaryColor: #BF3636;
+      --backgroundColor: #FFFFFF;
+      --textColor: #4B494B;
+      --backdropBackgroundColor: #00000040;
+      --backdropBackgroundBlur: 3px;
+      --iconColor: #BF3636;
+      --iconBackgroundColor: #FFFFFF;
+    }
+  </style>
+  <script
+    src="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.1/silktide-consent-manager.js"
+    integrity="sha384-5Pt34uiIbCsvfiiZXoLi4HRf/YBXjr9c8e+gYeVo9smUaInNHYVtc8NZ8wUnXJIq"
+    crossorigin="anonymous"></script>
+  <script>
+    window.silktideConsentManager.init({
+      backdrop: { show: true },
+      icon: { position: "bottomLeft" },
+      prompt: { position: "bottomCenter" },
+      consentTypes: [
+        {
+          id: "essential",
+          label: "Essential cookies",
+          description: "<p>These cookies are necessary for the website to function properly. They enable core features such as security, login sessions and saving your privacy preferences.</p>",
+          required: true
+        },
+        {
+          id: "analytics",
+          label: "Analytics cookies",
+          description: "<p>These cookies help us understand how visitors use Empo.cc, which pages are popular and how we can improve the website. We may use Google Analytics for this purpose.</p>",
+          required: false,
+          defaultValue: false,
+          gtag: "analytics_storage"
+        },
+        {
+          id: "marketing",
+          label: "Marketing cookies",
+          description: "<p>These cookies are used to display relevant advertisements and measure advertising performance. They may be used by services such as Google AdSense.</p>",
+          required: false,
+          defaultValue: false,
+          gtag: ["ad_storage", "ad_user_data", "ad_personalization"]
+        }
+      ],
+      text: {
+        prompt: {
+          title: "We value your privacy",
+          description: '<p>Empo.cc uses cookies to improve your experience, analyze website traffic and support advertising. You can choose which cookies you allow. Read our <a href="https://www.empo.cc/ppolicy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>',
+          acceptAllButtonText: "Accept all",
+          acceptAllButtonAccessibleLabel: "Accept all cookies",
+          rejectNonEssentialButtonText: "Reject non-essential",
+          rejectNonEssentialButtonAccessibleLabel: "Reject all non-essential cookies",
+          preferencesButtonText: "Cookie settings",
+          preferencesButtonAccessibleLabel: "Manage cookie preferences"
+        },
+        preferences: {
+          title: "Cookie preferences",
+          description: '<p>Choose which cookies you want to allow on Empo.cc. You can change your preferences at any time. For more information, read our <a href="https://www.empo.cc/ppolicy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>',
+          saveButtonText: "Save preferences",
+          saveButtonAccessibleLabel: "Save your cookie preferences",
+          creditLinkText: "",
+          creditLinkAccessibleLabel: ""
+        }
+      }
+    });
+  </script>
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GZ658ENR9W"></script>
@@ -217,35 +302,8 @@
 
     <div class="site-grid">
 
-      <!-- CAAP -->
 
-      <a
-        class="site-card"
-        href="https://caap.empo.cc/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Visit CAAP Supermarket official website">
-
-        <div class="image-wrap">
-
-          <div class="image-placeholder">
-            <span class="placeholder-letter">C</span>
-            <small>CAAP SUPERMARKET</small>
-          </div>
-
-          <span class="image-label">OFFICIAL WEBSITE</span>
-
-        </div>
-
-        <div class="card-caption">
-          <strong>CAAP Official Website</strong>
-          <span>CAAP Website</span>
-        </div>
-
-      </a>
-
-
-      <!-- NOW GAMES -->
+      <!-- NOWGAMES -->
 
       <article class="site-card">
 
@@ -253,7 +311,7 @@
 
           <div class="image-placeholder">
             <span class="placeholder-letter">N</span>
-            <small>NOW GAMES</small>
+            <small>NOWGAMES</small>
           </div>
 
           <span class="image-label">COMING SOON</span>
@@ -261,7 +319,27 @@
         </div>
 
         <div class="card-caption">
-          <strong>Now Games</strong>
+          <strong>Nowgames</strong>
+          <span>Coming Soon</span>
+        </div>
+
+      </article>
+
+       <article class="site-card">
+
+        <div class="image-wrap">
+
+          <div class="image-placeholder">
+            <span class="placeholder-letter">W</span>
+            <small>WEATHERNOW</small>
+          </div>
+
+          <span class="image-label">COMING SOON</span>
+
+        </div>
+
+        <div class="card-caption">
+          <strong>Weathernow</strong>
           <span>Coming Soon</span>
         </div>
 
@@ -287,30 +365,27 @@
 
       <!-- BLACKSTAR -->
 
-      <a
-        class="site-card"
-        href="https://blackstar.host.empo.cc/"
-        target="_blank"
-        rel="noopener noreferrer">
+      <article class="site-card">
 
         <div class="image-wrap">
 
           <img
-            src="https://cdn.nest.rip/uploads/a8d4b76e-37b8-4f4b-bf8f-9c15b72f2d41.png"
-            alt="BlackStar Development website preview"
+            src="/assets/blackstar.png"
+            alt="Blackstar Website Preview"
             loading="lazy"
             decoding="async">
 
-          <span class="image-label">HOSTED</span>
+          <span class="image-label">Blackstar Website Preview</span>
 
         </div>
+
 
         <div class="card-caption">
-          <strong>By BlackStar Development</strong>
-          <span>BlackStar Website</span>
+          <strong>Blackstar</strong>
+          <span>Temporarily unavailable</span>
         </div>
 
-      </a>
+      </article>
 
     </div>
   </section>
@@ -425,7 +500,7 @@
 
   <footer>
 
-    <span>empo.cc</span>
+    <span><button class="secret-trigger" id="empo-secret-trigger" type="button" aria-label="Open the secret Empo page">Empo</button>.cc</span>
 
     
 
@@ -480,9 +555,74 @@
 <script>
 
   // Current year
+  document.getElementById('year').textContent = new Date().getFullYear();
 
-  document.getElementById('year').textContent =
-    new Date().getFullYear();
+  // Change to true to enable the optional New Year effects.
+  const ENABLE_NEW_YEAR_EFFECTS = false;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (ENABLE_NEW_YEAR_EFFECTS) {
+    const holidayCanvas = document.createElement('canvas');
+    holidayCanvas.className = 'holiday-canvas';
+    holidayCanvas.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(holidayCanvas);
+    const holidayContext = holidayCanvas.getContext('2d');
+    const holidayColors = ['#fff2a6', '#ff7890', '#88ddff', '#b9ffad', '#ffffff'];
+    let particles = [];
+    let lastFirework = 0;
+
+    function resizeHolidayCanvas() {
+      const scale = Math.min(window.devicePixelRatio || 1, 2);
+      holidayCanvas.width = Math.floor(window.innerWidth * scale);
+      holidayCanvas.height = Math.floor(window.innerHeight * scale);
+      holidayContext.setTransform(scale, 0, 0, scale, 0, 0);
+    }
+
+    function launchFirework() {
+      const x = window.innerWidth * (0.18 + Math.random() * 0.64);
+      const y = window.innerHeight * (0.15 + Math.random() * 0.42);
+      const color = holidayColors[Math.floor(Math.random() * holidayColors.length)];
+      for (let i = 0; i < 44; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = 1 + Math.random() * 3.2;
+        particles.push({ x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed,
+          life: 45 + Math.random() * 30, color, size: 1 + Math.random() * 2 });
+      }
+    }
+
+    function drawHolidayEffects(now) {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const motionTime = reducedMotion.matches ? 0 : now;
+      holidayContext.clearRect(0, 0, w, h);
+
+      holidayContext.fillStyle = 'rgba(255,255,255,.82)';
+      for (let i = 0; i < 60; i++) {
+        const x = (i * 197 + motionTime * (0.012 + (i % 5) * 0.003)) % w;
+        const y = (i * 131 + motionTime * (0.025 + (i % 7) * 0.004)) % h;
+        holidayContext.beginPath();
+        holidayContext.arc(x, y, 1 + (i % 3) * 0.65, 0, Math.PI * 2);
+        holidayContext.fill();
+      }
+
+      if (!reducedMotion.matches && now - lastFirework > 1250) {
+        launchFirework();
+        lastFirework = now;
+      }
+      particles = particles.filter(p => p.life > 0);
+      particles.forEach(p => {
+        p.x += p.vx; p.y += p.vy; p.vy += 0.025; p.life--;
+        holidayContext.globalAlpha = Math.min(1, p.life / 24);
+        holidayContext.fillStyle = p.color;
+        holidayContext.fillRect(p.x, p.y, p.size, p.size);
+      });
+      holidayContext.globalAlpha = 1;
+      if (!reducedMotion.matches) requestAnimationFrame(drawHolidayEffects);
+    }
+
+    window.addEventListener('resize', resizeHolidayCanvas, { passive: true });
+    resizeHolidayCanvas();
+    requestAnimationFrame(drawHolidayEffects);
+  }
 
 
   // Reveal animations

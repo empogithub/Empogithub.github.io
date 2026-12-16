@@ -7,23 +7,102 @@
   <meta name="robots" content="noindex">
   <title>Scheduled Maintenance</title>
   <link rel="stylesheet" href="maintenance/style.css">
-<!-- Cookie consent -->
-<script
-  type="text/javascript"
-  charset="UTF-8"
-  src="https://cdn.cookie-script.com/s/88e726aea7cc3c4d891452f741c671a6.js">
-</script>
+  <!-- Google Consent Mode defaults must run before any Google tag. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    const storedConsent = (type) => {
+      try { return localStorage.getItem(`stcm.consent.${type}`) === 'true' ? 'granted' : 'denied'; }
+      catch { return 'denied'; }
+    };
+    gtag('consent', 'default', {
+      analytics_storage: storedConsent('analytics'),
+      ad_storage: storedConsent('marketing'),
+      ad_user_data: storedConsent('marketing'),
+      ad_personalization: storedConsent('marketing'),
+      functionality_storage: 'granted',
+      security_storage: 'granted'
+    });
+  </script>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.1/silktide-consent-manager.css"
+    integrity="sha384-EdMq+R+YOnsbelo08wPenoTlnxbAyxI11NMIxzugx/qAsbh64KcOkqxYqq6pfvO/"
+    crossorigin="anonymous">
+  <style>
+    #stcm-wrapper {
+      --boxShadow: -5px 5px 10px 0px #00000012, 0px 0px 50px 0px #0000001a;
+      --fontFamily: Helvetica Neue, Segoe UI, Arial, sans-serif;
+      --primaryColor: #BF3636;
+      --backgroundColor: #FFFFFF;
+      --textColor: #4B494B;
+      --backdropBackgroundColor: #00000040;
+      --backdropBackgroundBlur: 3px;
+      --iconColor: #BF3636;
+      --iconBackgroundColor: #FFFFFF;
+    }
+  </style>
+  <script
+    src="https://cdn.jsdelivr.net/gh/silktide/consent-manager@v2.0.1/silktide-consent-manager.js"
+    integrity="sha384-5Pt34uiIbCsvfiiZXoLi4HRf/YBXjr9c8e+gYeVo9smUaInNHYVtc8NZ8wUnXJIq"
+    crossorigin="anonymous"></script>
+  <script>
+    window.silktideConsentManager.init({
+      backdrop: { show: true },
+      icon: { position: "bottomLeft" },
+      prompt: { position: "bottomCenter" },
+      consentTypes: [
+        {
+          id: "essential",
+          label: "Essential cookies",
+          description: "<p>These cookies are necessary for the website to function properly. They enable core features such as security, login sessions and saving your privacy preferences.</p>",
+          required: true
+        },
+        {
+          id: "analytics",
+          label: "Analytics cookies",
+          description: "<p>These cookies help us understand how visitors use Empo.cc, which pages are popular and how we can improve the website. We may use Google Analytics for this purpose.</p>",
+          required: false,
+          defaultValue: false,
+          gtag: "analytics_storage"
+        },
+        {
+          id: "marketing",
+          label: "Marketing cookies",
+          description: "<p>These cookies are used to display relevant advertisements and measure advertising performance. They may be used by services such as Google AdSense.</p>",
+          required: false,
+          defaultValue: false,
+          gtag: ["ad_storage", "ad_user_data", "ad_personalization"]
+        }
+      ],
+      text: {
+        prompt: {
+          title: "We value your privacy",
+          description: '<p>Empo.cc uses cookies to improve your experience, analyze website traffic and support advertising. You can choose which cookies you allow. Read our <a href="https://www.empo.cc/ppolicy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>',
+          acceptAllButtonText: "Accept all",
+          acceptAllButtonAccessibleLabel: "Accept all cookies",
+          rejectNonEssentialButtonText: "Reject non-essential",
+          rejectNonEssentialButtonAccessibleLabel: "Reject all non-essential cookies",
+          preferencesButtonText: "Cookie settings",
+          preferencesButtonAccessibleLabel: "Manage cookie preferences"
+        },
+        preferences: {
+          title: "Cookie preferences",
+          description: '<p>Choose which cookies you want to allow on Empo.cc. You can change your preferences at any time. For more information, read our <a href="https://www.empo.cc/ppolicy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>',
+          saveButtonText: "Save preferences",
+          saveButtonAccessibleLabel: "Save your cookie preferences",
+          creditLinkText: "",
+          creditLinkAccessibleLabel: ""
+        }
+      }
+    });
+  </script>
 
 </head>
 
 
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-GZ658ENR9W');
-</script>
 <body>
   <main class="page-panel error-panel">
     <section class="welcome">
